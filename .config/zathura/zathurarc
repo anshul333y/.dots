@@ -19,7 +19,7 @@ set zoom-min 10
 set guioptions ""
 
 # theme
-set font "inconsolata 15"
+set font "inconsolata 16"
 set default-bg "#000000"
 set default-fg "#F7F7F6"
 
