@@ -1,7 +1,7 @@
 @import "~/.cache/wal/colors-rofi-dark.rasi"
 
 configuration {
-    font:                  "Maple Mono NF CN Bold 16";
+    font:                  "Maple Mono NF CN Bold 11";
     show-icons:            true;
     icon-theme:            "Arc-X-D";
     display-drun:          "Applications";
@@ -23,8 +23,8 @@ window {
 }
 
 listview {
-    columns:               3;
-    lines:                 7;
+    columns:               4;
+    lines:                 12;
     spacing:               6px;
     fixed-height:          false;
     dynamic:               true;

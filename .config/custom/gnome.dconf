@@ -1,5 +1,5 @@
 [org/gnome/Console]
-custom-font='JetBrainsMono Nerd Font 13'
+custom-font='JetBrainsMono Nerd Font 11'
 font-scale=1.0
 last-window-maximised=false
 last-window-size=(1680, 940)
@@ -100,7 +100,7 @@ toggle-quick-settings=@as []
 [org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9]
 default-size-columns=165
 default-size-rows=38
-font='JetBrainsMono Nerd Font 13'
+font='JetBrainsMono Nerd Font 11'
 scrollbar-policy='never'
 use-system-font=false
 visible-name='anshul333y'

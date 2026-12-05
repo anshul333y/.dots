@@ -1,8 +1,8 @@
 theme = "/home/anshul333y/.cache/wal/colors-ghostty"
 
-font-family = Maple Mono NF CN
+font-family = JetBrainsMono Nerd Font
 
-font-size = 13
+font-size = 11
 background-opacity = 0.8
 
 gtk-titlebar = false

@@ -9,8 +9,8 @@ return {
 	color_scheme_dirs = { home .. "/.cache/wal" },
 	color_scheme = "wezterm-wal",
 
-	font = wezterm.font("Maple Mono NF CN"),
-	font_size = 13,
+	font = wezterm.font("JetBrainsMono Nerd Font"),
+	font_size = 11,
 
 	window_background_opacity = 0.8,
 	initial_cols = 165,
