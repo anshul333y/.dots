@@ -24,8 +24,11 @@ elif command -v apt >/dev/null 2>&1; then
   export MANPAGER="batcat -l man -p"
 fi
 
+export HISTFILE="$XDG_STATE_HOME/zsh/history"
 export ZSH_COMPDUMP="$XDG_CACHE_HOME/zsh/zcompdump-$HOST-$ZSH_VERSION"
 export STARSHIP_CONFIG="$XDG_CONFIG_HOME/starship/starship.toml"
+export ATUIN_HOME="$XDG_DATA_HOME/atuin"
+
 export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/gcr/ssh"
 export WGETRC="$XDG_CONFIG_HOME/wget/wgetrc"
 export GNUPGHOME="$XDG_DATA_HOME/gnupg"
@@ -42,3 +45,5 @@ export BUN_INSTALL="$XDG_DATA_HOME/bun"
 export CARGO_HOME="$XDG_DATA_HOME/cargo"
 export DOCKER_CONFIG="$XDG_CONFIG_HOME/docker"
 export _JAVA_OPTIONS=-Djava.util.prefs.userRoot="$XDG_CONFIG_HOME/java"
+
+export COPILOT_HOME="$XDG_CONFIG_HOME/copilot"

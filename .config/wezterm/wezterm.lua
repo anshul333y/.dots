@@ -3,6 +3,7 @@ local home = os.getenv("HOME")
 
 return {
 	enable_wayland = false,
+	enable_tab_bar = false,
 
 	default_prog = { "/bin/zsh", "-i" },
 

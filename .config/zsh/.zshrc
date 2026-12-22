@@ -1,7 +1,6 @@
 # anshul333y's zsh config
 
 # history
-HISTFILE="$XDG_STATE_HOME"/zsh/history
 HISTSIZE=10000000
 SAVEHIST=10000000
 setopt APPEND_HISTORY
@@ -38,8 +37,8 @@ if (( RANDOM % 3 == 0 )); then
   eval "$(starship init zsh)"
 fi
 
-# fzf
-source <(fzf --zsh)
+# atuin
+eval "$(atuin init zsh)"
 
 # zoxide
 eval "$(zoxide init --cmd cd zsh)"
